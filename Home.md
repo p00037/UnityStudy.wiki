@@ -15,32 +15,19 @@
 ## フォルダ構成
 ```
 Assets/
-├─ Asset StoreからインストールしたAssetの各フォルダ/
-├─ Domain/
-│ ├─ MyGroup/
-│ │  ├─ Scenes/
-│ │  │Scenes/
-│ │  ├─ Enums/
-│ │  ├─ Entities/
-│ │  ├─ ValueObjects/
-│ │  └─ ...
-│ ├─ Users/
-│ │  └─ ...
-│ └─ Products/
-│     └─ ...
-├─ Exceptions/
-├─ Helpers/
-├─ Http/
-├─ Models/
-├─ Providers/
-├─ Shared/
-│ ├─ Domain/
-│ └─ UseCases/
-├─ UseCases/
-│ ├─ Orders/
-│ ├─ Users/
-│ ├─ Products/
-│ └─ ...
-└─ View/
+├─ Asset1（Asset StoreからインストールしたAsset）/
+├─ Asset2/
+└─ MyGroup/（直下に複数のSceneで使うものを配置）
+   ├─ Scenes/
+   │  ├─SceneName1/
+   │  │ ├─ Scripts/
+   │  │ ├─ Prefabs/
+   │  │ └─ ...
+   │  ├─SceneName2/
+   │  │ └─ ...
+   │  └─ ...
+   ├─ Scripts/
+   ├─ Prefabs/
+   └─ ...
 ```
-## アセット
+## Asset
