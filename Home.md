@@ -15,7 +15,7 @@
 ## フォルダ構成
 ```
 Assets/
-├─ Asset1（Asset StoreからインストールしたAsset）/
+├─ Asset1/（Asset StoreからインストールしたAsset）
 ├─ Asset2/
 └─ MyGroup/（直下に複数のSceneで使うものを配置）
    ├─ Scenes/
