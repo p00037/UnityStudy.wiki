@@ -4,13 +4,13 @@
 * [GameObject](https://docs.unity3d.com/ja/2023.2/ScriptReference/GameObject.html)
 
 ## スクリプトの種類
-* コントローラースクリプト  
+* Controllerスクリプト  
     オブジェクトに紐づくもの
-* ジェネレータースクリプト  
+* Generatorスクリプト  
     オブジェクトの生成
-* マネージャースクリプト  
+* Managerスクリプト  
     いくつかのオブジェクトをまとめて管理するもの
-* ディレクタースクリプト  
+* Directorスクリプト  
     全体の動きをまとめるもの
 
 ## フォルダ構成
