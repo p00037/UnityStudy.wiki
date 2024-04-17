@@ -11,3 +11,36 @@
     オブジェクトの生成
 * ディレクタースクリプト  
     全体の動きをまとめるもの
+
+## フォルダ構成
+```
+Assets/
+├─ Asset StoreからインストールしたAssetの各フォルダ/
+├─ Domain/
+│ ├─ MyGroup/
+│ │  ├─ Scenes/
+│ │  │Scenes/
+│ │  ├─ Enums/
+│ │  ├─ Entities/
+│ │  ├─ ValueObjects/
+│ │  └─ ...
+│ ├─ Users/
+│ │  └─ ...
+│ └─ Products/
+│     └─ ...
+├─ Exceptions/
+├─ Helpers/
+├─ Http/
+├─ Models/
+├─ Providers/
+├─ Shared/
+│ ├─ Domain/
+│ └─ UseCases/
+├─ UseCases/
+│ ├─ Orders/
+│ ├─ Users/
+│ ├─ Products/
+│ └─ ...
+└─ View/
+```
+## アセット
