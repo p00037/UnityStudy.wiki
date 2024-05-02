@@ -32,8 +32,8 @@ Assets/
    └─ ...
 ```
 ## Asset
-[2D Platformer Tileset](https://assetstore.unity.com/packages/2d/environments/2d-platformer-tileset-173155#description)
+* [2D Platformer Tileset](https://assetstore.unity.com/packages/2d/environments/2d-platformer-tileset-173155#description)
 
 ## 学習
-[Unityマルチプレイゲーム制作入門](https://yuru-uni.com/multiplay-tutorial/)
-[Unityを学ぶ人におすすめしたい本19選！目的別に超厳選！](https://sole-game-creater.com/unity-textbook/)
+* [Unityマルチプレイゲーム制作入門](https://yuru-uni.com/multiplay-tutorial/)
+* [Unityを学ぶ人におすすめしたい本19選！目的別に超厳選！](https://sole-game-creater.com/unity-textbook/)
