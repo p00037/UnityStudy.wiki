@@ -36,3 +36,4 @@ Assets/
 
 ## 学習
 [Unityマルチプレイゲーム制作入門](https://yuru-uni.com/multiplay-tutorial/)
+[Unityを学ぶ人におすすめしたい本19選！目的別に超厳選！](https://sole-game-creater.com/unity-textbook/)
