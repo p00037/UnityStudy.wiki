@@ -35,6 +35,6 @@ Assets/
 * [2D Platformer Tileset](https://assetstore.unity.com/packages/2d/environments/2d-platformer-tileset-173155#description)
 
 ## 学習
-* [Unityを学ぶ人におすすめしたい本19選！目的別に超厳選！](https://sole-game-creater.com/unity-textbook/)
-* [Unityの教科書 Unity 2023完全対応版](https://www.amazon.co.jp/Unity%E3%81%AE%E6%95%99%E7%A7%91%E6%9B%B8-Unity-2023%E5%AE%8C%E5%85%A8%E5%AF%BE%E5%BF%9C%E7%89%88-%E5%8C%97%E6%9D%91%E6%84%9B%E5%AE%9F/dp/4815621365)
-* [Unityマルチプレイゲーム制作入門](https://yuru-uni.com/multiplay-tutorial/)
+* [Unityを学ぶ人におすすめしたい本19選！目的別に超厳選！(web)](https://sole-game-creater.com/unity-textbook/)
+* [Unityの教科書 Unity 2023完全対応版(書籍)](https://www.amazon.co.jp/Unity%E3%81%AE%E6%95%99%E7%A7%91%E6%9B%B8-Unity-2023%E5%AE%8C%E5%85%A8%E5%AF%BE%E5%BF%9C%E7%89%88-%E5%8C%97%E6%9D%91%E6%84%9B%E5%AE%9F/dp/4815621365)
+* [Unityマルチプレイゲーム制作入門(web)](https://yuru-uni.com/multiplay-tutorial/)
