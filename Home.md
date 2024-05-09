@@ -33,6 +33,8 @@ Assets/
 ```
 ## Asset
 * [2D Platformer Tileset](https://assetstore.unity.com/packages/2d/environments/2d-platformer-tileset-173155#description)
+* [DOTween (HOTween v2)](https://assetstore.unity.com/packages/tools/animation/dotween-hotween-v2-27676)
+* [Joystick Pack](https://assetstore.unity.com/packages/tools/input-management/joystick-pack-107631)
 
 ## 学習
 * [【web】Unityを学ぶ人におすすめしたい本19選！目的別に超厳選！](https://sole-game-creater.com/unity-textbook/)
