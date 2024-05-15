@@ -43,3 +43,4 @@ Assets/
 * [【udemy】【Unity C# ゲーム開発初心者レベルアップ】7つの2Dパズルゲームを作っておぼえる！UnityとC#講座](https://www.udemy.com/course/unity-777puzzle/?couponCode=ST2MT43024)
 * [【udemy】【Unity C# ゲーム開発】ヴァンパイアサバイバーズ風2Dローグライトゲーム開発講座](https://www.udemy.com/course/unity-game-vampiresurvivors/?couponCode=ST2MT43024)
 * [【web】Unityマルチプレイゲーム制作入門](https://yuru-uni.com/multiplay-tutorial/)
+* [【web】Unity Learn](https://learn.unity.com/pathways)
