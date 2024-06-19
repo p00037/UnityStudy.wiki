@@ -48,3 +48,4 @@ Assets/
 
 ## 参考記事
 * [Unity設計入門：目次](https://qiita.com/wolfmagnate/items/cf7081a0352667b12d6a)
+* [プロジェクトの規模が拡大するのに合わせてコードを設計する方法](https://unity.com/ja/how-to/how-architect-code-your-project-scales)
